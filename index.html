@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poojbucks — Chocolate Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playball&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="menu.css" />
+  <link rel="stylesheet" href="celebrate.css" />
+</head>
+<body class="chocolate">
+  <div class="noise"></div>
+  <section class="intro" id="intro" aria-label="Chocolate cup opening game">
+    <div class="intro-orbit orbit-a"></div><div class="intro-orbit orbit-b"></div>
+    <p class="eyebrow">A tiny ritual before your coffee</p>
+    <h1>Hold the cup<br><em>until it melts.</em></h1>
+    <button class="choco-cup" id="introCup" aria-label="Press and hold to open Poojbucks">
+      <span class="choco-lid"></span><span class="cup-mark">P</span><span class="cup-handle"></span><span class="pour-progress"></span>
+    </button>
+    <p class="hold-note" id="holdNote">press &amp; hold for a chocolate surprise</p>
+    <div class="explosion" id="explosion"></div>
+  </section>
+
+  <main id="site" class="site" aria-hidden="true">
+    <nav>
+      <a class="logo" href="#home" aria-label="Poojbucks home"><span class="logo-bean">◒</span><span>Poojbucks</span></a>
+      <div class="nav-links"><a href="#menu">Coffee ritual</a><a href="#story">Our story</a><a href="#club">The 50 club</a></div>
+      <button class="cart" id="cartBtn">Bag <span id="bagCount">0</span></button>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">EST. 2026 · MADE FOR SLOW MORNINGS</p>
+        <h2>Coffee,<br><i>in its most</i><br>golden hour.</h2>
+        <p class="lede">Poojbucks is your little chocolate-brown pause: hand-poured coffee, soft light, and a little bit of heroic energy.</p>
+        <a class="gold-btn" href="#menu">Begin your pour <b>→</b></a>
+      </div>
+      <div class="hero-art">
+        <span class="bean bean-one">✦</span><span class="bean bean-two">✦</span><span class="bean bean-three">✦</span>
+        <div class="halo"></div>
+        <img src="assets/barista.png" alt="Poojbucks superhero coffee barista" class="barista" />
+        <div class="hero-stamp"><strong>100%</strong><span>small batch<br>joy</span></div>
+      </div>
+    </section>
+
+    <section class="ritual" id="menu">
+      <div class="section-title"><p class="eyebrow">MAKE IT YOUR WAY</p><h2>Your <i>pour</i>, your volume.</h2><p>Choose a size, then press and hold the brass pipe. The cup fills only while you hold it.</p></div>
+      <div class="drink-menu" role="group" aria-label="Choose your coffee">
+        <button class="drink active" data-name="Velvet Mocha" data-desc="Single-origin espresso, dark chocolate and cloud milk." data-price="185" data-tone="#542319"><b>Velvet Mocha</b><small>chocolate cloud</small></button>
+        <button class="drink" data-name="Caramel Comet" data-desc="Buttery caramel, espresso and a soft cream finish." data-price="195" data-tone="#a8662d"><b>Caramel Comet</b><small>golden & smooth</small></button>
+        <button class="drink" data-name="Matcha Meteor" data-desc="Ceremonial matcha, milk and a sweet vanilla lift." data-price="205" data-tone="#789a3b"><b>Matcha Meteor</b><small>bright green calm</small></button>
+        <button class="drink" data-name="Cloud Latte" data-desc="Silky milk, espresso and vanilla bean foam." data-price="175" data-tone="#c9a77c"><b>Cloud Latte</b><small>soft & classic</small></button>
+        <button class="drink" data-name="White Choco Star" data-desc="White chocolate, espresso and a constellation of cream." data-price="215" data-tone="#e7d5ba"><b>White Choco Star</b><small>sweet luxury</small></button>
+        <button class="drink" data-name="Espresso Flash" data-desc="A short intense shot with a cocoa-dark finish." data-price="145" data-tone="#2b140d"><b>Espresso Flash</b><small>tiny but mighty</small></button>
+      </div>
+      <div class="coffee-lab">
+        <div class="size-picker" role="group" aria-label="Select coffee size">
+          <button class="size active" data-ml="100"><b>100</b><span>ml</span><small>Short &amp; bold</small></button>
+          <button class="size" data-ml="150"><b>150</b><span>ml</span><small>Just right</small></button>
+          <button class="size" data-ml="200"><b>200</b><span>ml</span><small>Long &amp; cosy</small></button>
+        </div>
+        <div class="pour-station">
+          <div class="pipe"><span class="pipe-neck"></span><span class="pipe-arm"></span><button id="pourButton" class="tap" aria-label="Hold to pour coffee">HOLD<br>TO POUR</button><span class="spout"></span></div>
+          <div class="coffee-stream" id="stream"></div>
+          <div class="cup-wrap"><div class="coffee-cup"><div class="coffee-surface" id="surface"></div><span class="cup-logo">P</span><span class="handle"></span></div><p><span id="selectedMl">100</span>ml · velvet mocha</p></div>
+          <div class="fill-readout"><strong id="fillPercent">0%</strong><span>of your chosen pour</span></div>
+        </div>
+        <div class="order-panel"><span class="order-icon">✦</span><h3 id="drinkName">Velvet<br>Mocha</h3><p id="drinkDesc">Single-origin espresso, dark chocolate &amp; cloud milk.</p><div class="order-line"><span id="orderSize">100ml</span><b>₹ <span id="drinkPrice">185</span></b></div><button id="orderBtn" class="gold-btn wide" disabled>Fill your cup first <b>→</b></button></div>
+      </div>
+    </section>
+
+    <section class="club" id="club"><div><p class="eyebrow">THE VERY UNREASONABLE REWARD</p><h2>Have 50 coffees.<br><i>Get 50% off.</i></h2><p>Yes, we know. That is a lot of coffee. We believe in your potential.</p><a href="#menu">Start collecting →</a></div><div class="fifty">50<span>%</span><small>off your<br>next masterpiece</small></div></section>
+    <section class="story" id="story"><p class="eyebrow">A BRIEF LOVE LETTER</p><h2>For the people who<br>make room for a <i>good cup.</i></h2></section>
+    <footer><a class="logo" href="#home"><span class="logo-bean">◒</span><span>Poojbucks</span></a><span>Made with cacao &amp; courage.</span><div class="themes"><span>mood</span><button data-theme="chocolate" class="theme-dot choc" aria-label="Chocolate theme"></button><button data-theme="light" class="theme-dot light" aria-label="Light theme"></button><button data-theme="dark" class="theme-dot dark" aria-label="Dark theme"></button></div></footer>
+  </main>
+  <div class="toast" id="toast">
+    <video id="toastVideo" class="toast-video" src="assets/coffeeman-thanks.webm" playsinline muted></video>
+    <span id="toastTitle">감사합니다</span>
+    <small id="toastNote">Thank you — your coffee hero is on it!</small>
+  </div>
+
+  <div class="review-bot" id="reviewBot">
+    <button class="review-toggle" id="reviewToggle" aria-label="Open review chat">
+      <span class="review-toggle-icon">☕</span>
+      <span class="review-toggle-text">Rate your visit</span>
+    </button>
+    <div class="review-panel" id="reviewPanel" aria-hidden="true">
+      <div class="review-head">
+        <span class="review-avatar">◒</span>
+        <div><b>Poojbucks Coffeeman</b><small>tell me about your coffee</small></div>
+        <button class="review-close" id="reviewClose" aria-label="Close review chat">×</button>
+      </div>
+      <div class="review-messages" id="reviewMessages">
+        <div class="review-msg bot">Hey! I'm the Poojbucks coffeeman ☕ How was your coffee today?</div>
+      </div>
+      <form class="review-form" id="reviewForm">
+        <input type="text" id="reviewInput" placeholder="Type your review..." autocomplete="off" />
+        <button type="submit" aria-label="Send review">→</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

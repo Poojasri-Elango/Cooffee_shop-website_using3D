@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#06070f" />
+    <meta name="description" content="Poojasri — Aspiring Software Developer. Interactive 3D portfolio showcasing SQL, Java, Python, and testing expertise." />
+    <title>Poojasri · Aspiring Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-K71Jh_IN.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D-FKk_rf.css">
+  <script async src="https://bolt.new/badge.js?s=daeb265c-2c7d-4063-b56b-3f512b912873"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
